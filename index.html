@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#155576">
+  <meta name="description" content="星落湖畔，一款中文田园冒险游戏。在半山农庄收获第一季小麦，穿过雾杉山谷，重建白露城。">
+  <meta property="og:title" content="星落湖畔 · Starlake">
+  <meta property="og:description" content="沿河去看海，翻山回家种田。中文田园 RPG，现可在浏览器试玩。">
+  <title>星落湖畔 · Starlake</title>
+  <link rel="icon" href="data:,">
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;color:ivory;background:#134868;font:16px/1.5 "PingFang SC","Microsoft Yahei","Noto Sans CJK SC",sans-serif}
+    main{min-height:100vh;min-height:100svh;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding: max(4.2vh,env(safe-area-inset-top)) 1rem max(2.6vh,env(safe-area-inset-bottom));position:relative}
+    picture,picture img,.sky{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover}
+    .sky{z-index:-1;background:linear-gradient(180deg,#04295b70,transparent 32%,transparent 68%,#123d386b 79%,#082934ef 100%)}
+    header{font-size:clamp(2.65rem,min(8.8vw,8.9vh),6.9rem);text-shadow:0 .042em .012em #163d58,0 .065em .15em #06263d9c}
+    h1{margin:.07em 0 .11em;font:700 1em/1.14 "Songti SC","Source Han Serif SC","Noto Serif CJK SC","SimSun",serif;letter-spacing:.18em;text-indent:.18em}
+    .name{font:600 .247em/1.4 Georgia,serif;letter-spacing:.57em;text-indent:.57em;color:#ffedbd}
+    .crest{display:flex;align-items:center;justify-content:center;gap:.08em;color:#ffe4a6;filter:drop-shadow(0 2px 2px #0c314d69)}
+    .crest:before,.crest:after{content:"";height:1.5px;width:1.4em;background:linear-gradient(90deg,transparent,currentColor)}
+    .crest:after{transform:rotate(180deg)}
+    .crest svg{height:.51em}
+    .play{display:grid;gap:clamp(.54rem,1.28vh,.9rem);text-shadow:0 1px 2px #082731,0 1px 6px #062d40}
+    .play p{margin:0;letter-spacing:.12em;font-weight:600;font-size:clamp(14px,2.1vh,19px)}
+    nav{display:flex;gap:.78rem;justify-content:center}
+    a{text-decoration:none;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:.55em;font-size:clamp(16px,2.22vh,20px);border-radius:6em;min-height:3em;padding:.53em 1.5em;transition:transform .2s,filter .2s;color:#fff4d7;background:linear-gradient(#2c645a,#163e40);border:1.5px solid #ffd589;box-shadow:0 0 0 2px #523822,0 .2em .92em #00183280,inset 0 2px 1px #ffffff56;text-shadow:0 1px 2px #063539}
+    .primary{padding-inline:1.9em;background:linear-gradient(#fff0b8,#f6c466 60%,#efa948);text-shadow:0 1px 1px #fff4bf;color:#57350e}
+    .primary svg{width:1.17em}
+    a:hover,a:focus-visible{filter:brightness(1.11);transform:translateY(-2px);outline:2px solid #fff5c7;outline-offset:4px}
+    small{display:block;color:#e6f3eb;letter-spacing:.08em;font-size:clamp(12px,1.53vh,14px)}
+    footer{font:500 clamp(11px,1.6vh,15px)/1.5 Georgia,serif;letter-spacing:.07em;color:#ffedc9}
+    @media(max-aspect-ratio:1/1){
+      main{padding: max(8svh,env(safe-area-inset-top)) .7rem max(4svh,env(safe-area-inset-bottom))}
+      header{font-size:min(15vw,8svh)}
+      .sky{background:linear-gradient(#0329606b,transparent 32%,transparent 65%,#0b3035df 100%)}
+      a,.primary{font-size:clamp(14px,4.15vw,19px);padding:.65em 1.12em}
+      footer{font-size:min(3.13vw,15px);letter-spacing:.038em}
+    }
+    @media(max-height:530px) and (orientation:landscape){
+      main{padding-block:2.5vh}
+      .play{gap:.35rem} .play p{display:none}a,.primary{min-height:2.4em;padding:.38em 1.31em;font-size:14px}
+      header{font-size:min(9.52vh,3.1rem)}.crest svg{height:.52em}
+      .sky{background:linear-gradient(#03365859,transparent 35%,transparent 65%,#112f38eb)}
+    }
+  </style>
+</head>
+<body>
+<main>
+  <picture aria-hidden="true"><source media="(max-aspect-ratio: 1/1)" srcset="portrait.jpg"><img src="landscape.jpg" alt=""></picture><div class="sky"></div>
+  <header>
+    <div class="crest"><svg viewBox="0 0 180 40" fill="currentColor" aria-hidden="true">
+      <path d="M90 0l4 16 16 4-16 4-4 16-4-16-16-4 16-4Z"/>
+      <path d="M54 13l2 5 6 2-6 2-2 5-2-5-6-2 6-2zm72 0 2 5 6 2-6 2-2 5-2-5-6-2 6-2z"/>
+      <path d="M0 20q19 0 38-6Q27 21 0 20m180 0q-19 0-38-6 11 7 38 6"/>
+    </svg></div>
+    <h1>星落湖畔</h1><div class="name" lang="en">STARLAKE</div>
+  </header>
+  <section class="play">
+    <p id="greeting">沿河去看海，翻山回家种田。</p>
+    <nav aria-label="选择游戏视角">
+      <a class="primary" href="play/?view=3D"><svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3a1 1 0 0 1 1.5-.8l15 9a1 1 0 0 1 0 1.6l-15 9A1 1 0 0 1 5 21Z"/></svg><span id="enter">开始游戏</span> · 3D</a>
+      <a href="play/?view=2D">手绘视角</a>
+    </nav>
+    <small>试玩版 v0.8.0　·　两种视角共用浏览器存档</small>
+    <footer lang="en">End of Dec 2026　·　Made with GPT-6.3 Astra Ultra</footer>
+  </section>
+</main>
+<script>
+  try{
+    const save=JSON.parse(localStorage.getItem('starlake-save-1'))
+    if(save?.version===1 && Number.isSafeInteger(save.day) && save.day>0){
+      document.getElementById('enter').textContent='继续游戏'
+      document.getElementById('greeting').textContent='欢迎回来，艾琳　·　第 '+save.day+' 天'
+    }
+  }catch{}
+</script>
+</body>
+</html>

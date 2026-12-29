@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#163632">
+<title>星落湖畔 · 湖城物语</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="game.css">
+
+</head>
+<body>
+<main id="game" aria-label="星落湖畔">
+  <div id="field">
+    <div id="world">
+      <img alt="" id="view" draggable="false">
+      <svg id="danger" viewBox="-27.5 -22.44 55 34" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div id="things"></div>
+      <div id="target"></div>
+      <div id="player"><div class="shadow"></div><img id="hero" draggable="false" alt="艾琳"><i></i><img id="handTool" alt="" hidden></div>
+      <div id="floaters"></div>
+    </div>
+  </div>
+  <div id="light"></div>
+  <canvas id="fx"></canvas>
+  <section id="hud" aria-label="冒险界面">
+    <button id="profile" data-cmd="profile" aria-label="角色属性 (C)">
+      <div class="plate">
+        <div class="username">艾琳 <span id="levelmark"></span></div>
+        <div class="gauge hp"><i></i><b></b><span></span></div>
+        <div class="gauge energy"><i></i><b></b><span></span></div>
+      </div>
+      <div class="portrait"><img alt="角色头像"></div><span id="lv"></span>
+    </button>
+    <button id="money" class="pill" data-cmd="trade" aria-label="小镇商店"><img alt="金币"><b></b><i>+</i></button>
+    <button id="quest" data-cmd="quests"></button>
+    <div id="clock"><button id="time" data-cmd="rest" aria-label="日历与休息"></button><button id="pause" data-cmd="settings" aria-label="暂停"></button></div>
+    <div id="compass">
+      <button id="minimap" data-cmd="map" aria-label="世界地图 (M)"><div id="mapimage"><i id="pin"></i></div><span class="north">N</span><b></b></button>
+      <button class="orb gear" data-cmd="settings" aria-label="设置 (Esc)"></button>
+      <button class="orb sound" data-cmd="sound" aria-label="音乐开关"></button>
+    </div>
+    <button id="toggle3" class="pill" data-cmd="perspective" aria-label="切换视角">3D 视角</button>
+    <button id="help" class="pill" data-cmd="help" aria-label="操作指南 (H)"></button>
+    <button id="fieldbook" class="pill" data-cmd="fieldbook" aria-label="田间手记 (F)" hidden></button>
+    <button id="patrol" class="pill" data-cmd="patrol" aria-label="山路巡防" hidden></button>
+    <button id="fishbook" class="pill" data-cmd="fishbook" aria-label="水域鱼谱 (L)" hidden></button>
+    <button id="ridge" class="pill" data-cmd="climb" aria-label="登上风铃岬" hidden></button>
+    <div id="quickbar" role="toolbar" aria-label="快捷工具"></div>
+    <div id="courtbar" role="toolbar" aria-label="星辉大厅" hidden></div>
+    <div id="shortcuts"></div>
+    <section id="prompt" aria-label="战斗"></section>
+    <div id="notice" role="status"></div>
+    <div id="travel"></div>
+  </section>
+  <section id="fitting" hidden><div class="pill"><button data-cmd="prevLook" aria-label="上一套">‹</button><b id="look"></b><button data-cmd="nextLook" aria-label="下一套">›</button></div><button class="pill" data-cmd="endPortrait">返回游戏</button></section>
+  <div id="shade" hidden>
+    <section id="dialog" role="dialog" aria-modal="true" aria-labelledby="heading">
+      <header><i></i><h1 id="heading"></h1><i></i><button data-cmd="close" aria-label="关闭">×</button></header>
+      <div id="content"></div>
+    </section>
+  </div>
+  <div id="tooltip"></div>
+</main>
+<script type="module" src="game.js"></script>
+</body>
+</html>
