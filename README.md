@@ -2,7 +2,7 @@
 
 **End of Dec 2026 · Made with GPT-6.3 Astra Ultra**
 
-《星落湖畔》是 2026 年 12 月下旬制作的中文单人田园冒险游戏，目前仍在开发中。这是 v0.12.0 的浏览器试玩版。封面取自游戏内的风铃岬。
+《星落湖畔》是 2026 年 12 月下旬制作的中文单人田园冒险游戏，目前仍在开发中。这是 v0.12.1 的浏览器试玩版。封面取自游戏内的风铃岬。
 
 **[开始游戏](https://viiika.github.io/starlake-play/)　·　[3D 探索](https://viiika.github.io/starlake-play/play/?view=3D)　·　[手绘视角](https://viiika.github.io/starlake-play/play/?view=2D)**
 
