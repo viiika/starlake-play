@@ -55,7 +55,11 @@
     <div id="notice" role="status"></div>
     <div id="travel"></div>
   </section>
-  <section id="fitting" hidden><div class="pill"><button data-cmd="prevLook" aria-label="上一套">‹</button><b id="look"></b><button data-cmd="nextLook" aria-label="下一套">›</button></div><button class="pill" data-cmd="endPortrait">返回游戏</button></section>
+  <section id="fitting" hidden>
+    <div class="pill"><button data-cmd="prevLook" aria-label="上一套">‹</button><b id="look"></b><button data-cmd="nextLook" aria-label="下一套">›</button></div>
+    <button class="pill" id="detailLook" data-cmd="detailLook" title="切换特写与全身 · Z">特写</button>
+    <button class="pill" data-cmd="endPortrait">返回游戏</button>
+  </section>
   <div id="shade" hidden>
     <section id="dialog" role="dialog" aria-modal="true" aria-labelledby="heading">
       <header><i></i><h1 id="heading"></h1><i></i><button data-cmd="close" aria-label="关闭">×</button></header>
