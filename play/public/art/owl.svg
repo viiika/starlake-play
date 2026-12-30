@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="164" viewBox="0 0 256 164">
+ <defs>
+  <linearGradient id="violet" x2="0" y2="100%"><stop stop-color="#a788ef"/><stop offset=".62" stop-color="#584096"/><stop offset="1" stop-color="#312348"/></linearGradient>
+  <g id="wing" stroke="#352040" stroke-width="3" stroke-linejoin="round">
+   <path fill="url(#violet)" d="M108 90Q82 37 5 15Q9 36 25 46L9 45Q17 63 36 72H20Q24 91 47 95L36 98Q46 114 68 112L65 118Q87 125 109 105Z"/>
+   <path fill="#ffd889" stroke="none" d="M12 21L48 44 24 36ZM16 49L59 75 31 65ZM26 75L60 93 37 87ZM44 100L68 107 54 107Z"/>
+   <path fill="#9471d3" d="M97 83Q57 41 56 57Q56 65 66 74Q52 67 59 82L72 92Q64 93 74 100Q92 112 98 100"/>
+  </g>
+  <g id="eye">
+   <ellipse cx="106" cy="66" rx="20" ry="23" fill="#50354e"/>
+   <ellipse cx="108" cy="66" rx="15" ry="19" fill="#ff9d21"/>
+   <ellipse cx="110" cy="66" rx="10" ry="14" fill="#2b193a"/>
+   <circle cx="113" cy="61" r="4.6" fill="white"/>
+   <path d="M75 21Q109 30 126 57Q93 43 75 21" fill="#efb75c" stroke="#492349" stroke-width="4"/>
+  </g>
+ </defs>
+ <use href="#wing"/><use href="#wing" transform="translate(256 0) scale(-1 1)"/>
+ <g stroke="#352040" stroke-width="3">
+  <path fill="#df8d35" d="M105 129l-7 19 12-6 5 8 7-18m29-3 7 19-12-6-5 8-7-18"/>
+  <ellipse cx="128" cy="102" rx="42" ry="39" fill="#664698"/>
+  <ellipse cx="128" cy="110" rx="32" ry="27" fill="#ffdf9d"/>
+  <path fill="#21988c" d="M92 92Q72 97 43 118L63 116 59 128Q90 122 98 105Q138 121 168 104L166 89Z"/>
+  <path fill="url(#violet)" d="M86 51L67 6 103 23Q128 10 153 23L189 6 170 51Q190 97 128 105Q66 97 86 51Z"/>
+  <path fill="#ffedc4" d="M128 48C76-2 59 83 105 93L128 102 151 93C197 83 180-2 128 48Z"/>
+  <path fill="#ffac26" d="M119 83L128 78 137 83 128 96Z"/><path fill="#59ffe2" d="M128 17L136 29 128 43 120 29Z"/>
+ </g>
+ <use href="#eye"/><use href="#eye" transform="translate(256 0) scale(-1 1)"/>
+ <path d="M98 106L152 130" stroke="#754536" stroke-width="5"/>
+ <g transform="translate(145 116) rotate(9)" stroke="#784030" stroke-width="2"><rect width="30" height="23" rx="4" fill="#b46636"/><path d="M0 1H30L16 14Z" fill="#fff1c7"/><circle cx="16" cy="12" r="3.4" fill="#de473c"/></g>
+</svg>

@@ -28,6 +28,25 @@
     a{text-decoration:none;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:.55em;font-size:clamp(16px,2.22vh,20px);border-radius:6em;min-height:3em;padding:.53em 1.5em;transition:transform .2s,filter .2s;color:#fff4d7;background:linear-gradient(#2c645a,#163e40);border:1.5px solid #ffd589;box-shadow:0 0 0 2px #523822,0 .2em .92em #00183280,inset 0 2px 1px #ffffff56;text-shadow:0 1px 2px #063539}
     .primary{padding-inline:1.9em;background:linear-gradient(#fff0b8,#f6c466 60%,#efa948);text-shadow:0 1px 1px #fff4bf;color:#57350e}
     .primary svg{width:1.17em}
+    .visits{position:absolute;top:max(1.2em,env(safe-area-inset-top));left:max(1.5em,env(safe-area-inset-left));right:max(1.5em,env(safe-area-inset-right));gap:.74em;font-size:clamp(13px,1.65vh,16px)}
+    .visits a{font-size:inherit;background:linear-gradient(135deg,#2b2a57ee,#653c60ee);padding:.42em 1.03em;min-height:2.8em;white-space:nowrap}
+    .visits .visit{margin-left:auto}
+    .visits .valley{background:linear-gradient(135deg,#813633ee,#432943ee)}
+    .visits .bridge{background:linear-gradient(135deg,#194669f7,#332950ee)}
+    .visits .bank{background:linear-gradient(135deg,#247364f7,#143b4dee)}
+    .visits svg{width:1.29em;color:#ffdf87}
+    @media(max-width:715px){
+      .visits{top:max(.8em,env(safe-area-inset-top));left:.85em;right:.85em;gap:.58em}
+      .visits a{padding:.42em .8em;gap:.36em}
+    }
+    @media(max-width:600px){
+      .visits .visit{margin-left:0}
+      .visits{gap:.45em;left:.45em;right:.45em}
+      .visits a{padding:.4em min(1.5vw,.97em);min-height:3em}
+      main:has(.visits){padding-top:max(4em,8svh,calc(env(safe-area-inset-top) + 3em))}
+    }
+    @media(max-width:385px){.visits a{font-size:12px}.visits svg{width:1em}}
+    @media(max-width:333px){.visits svg{display:none}}
     a:hover,a:focus-visible{filter:brightness(1.11);transform:translateY(-2px);outline:2px solid #fff5c7;outline-offset:4px}
     small{display:block;color:#e6f3eb;letter-spacing:.08em;font-size:clamp(12px,1.53vh,14px)}
     footer{font:500 clamp(11px,1.6vh,15px)/1.5 Georgia,serif;letter-spacing:.07em;color:#ffedc9}
@@ -39,6 +58,8 @@
       footer{font-size:min(3.13vw,15px);letter-spacing:.038em}
     }
     @media(max-height:530px) and (orientation:landscape){
+      .visits{top:1em}.visits a{font-size:12px;padding:.44em .62em}
+      .visits .bank{margin-left:auto}.visits .visit{margin-left:0}
       main{padding-block:2.5vh}
       .play{gap:.35rem} .play p{display:none}a,.primary{min-height:2.4em;padding:.38em 1.31em;font-size:14px}
       header{font-size:min(9.52vh,3.1rem)}.crest svg{height:.52em}
@@ -57,13 +78,27 @@
     </svg></div>
     <h1>星落湖畔</h1><div class="name" lang="en">STARLAKE</div>
   </header>
+  <nav class="visits" aria-label="独立体验，不改动存档">
+  <a class="valley" href="play/?trial=beacons&amp;view=3D" title="与希雅点亮烽台，不写入存档">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="#ff8a39" d="M11 1c4 3 9 9 9 13a8 8 0 1 1-16 0q0-3 3-7 0 4 2 4c2-2 3-6 2-10Z"/><path d="M12 10q-7 10 0 11 7-2 0-11Z"/></svg>体验烽火
+  </a>
+  <a class="bridge" href="play/?trial=bridge&amp;view=3D" title="在五孔桥抵御暮羽枭，不写入存档">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="#ffd689" d="M12 2 21 5v7q-1 7-9 10-8-3-9-10V5Z"/><path fill="#354269" d="M12 5 19 7v5q-1 5-7 8-6-3-7-8V7Z"/><path d="m12 7 1.4 3.4L17 12l-3.6 1-1.4 4-1.4-4L7 12l3.6-1.6z"/></svg>体验护送
+  </a>
+  <a class="bank" href="play/?trial=bank&amp;view=3D" title="下车逛松风东岸，送麦或追回信袋，不写入存档">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m11 10-8-4 4-5 5 9 4-8 5 4-8 6 9 4-4 5-6-8-4 9-5-4 8-6Z"/><circle cx="12" cy="12" r="1.6" fill="#fff"/></svg>体验东岸
+  </a>
+  <a class="visit" href="play/?trial=feast&amp;view=3D" title="直接体验白露灯宴，不写入存档">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 2A10 10 0 1 0 22 14a8.9 8.9 0 0 1-11-12ZM17 2l1.3 4L22 7l-3.7 1.2L17 12l-1.2-3.8L12 7l3.8-1z"/></svg>体验灯宴
+  </a>
+  </nav>
   <section class="play">
     <p id="greeting">沿河去看海，翻山回家种田。</p>
     <nav aria-label="选择游戏视角">
       <a class="primary" href="play/?view=3D"><svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3a1 1 0 0 1 1.5-.8l15 9a1 1 0 0 1 0 1.6l-15 9A1 1 0 0 1 5 21Z"/></svg><span id="enter">开始游戏</span> · 3D</a>
       <a href="play/?view=2D">手绘视角</a>
     </nav>
-    <small>试玩版 v0.8.0　·　两种视角共用浏览器存档</small>
+    <small>试玩版 v0.12.0　·　两种视角共用浏览器存档</small>
     <footer lang="en">End of Dec 2026　·　Made with GPT-6.3 Astra Ultra</footer>
   </section>
 </main>
